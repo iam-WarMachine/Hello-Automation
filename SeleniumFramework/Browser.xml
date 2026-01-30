@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Suite" parallel="tests" thread-count="3">
+
+  <test name="TestOnChrome">  
+  <parameter name="BrowserName" value="Chrome"></parameter>
+    <packages>
+      <package name="Test"/>
+    </packages>
+  </test>
+  
+  <test name="TestOnFirefox">  
+  <parameter name="BrowserName" value="Firefox"></parameter>
+    <packages>
+      <package name="Test"/>
+    </packages>
+  </test>
+  
+ <!-- <test name="TestOnIE">  
+  <parameter name="BrowserName" value="IE"></parameter>
+    <packages>
+      <package name="Test"/>
+    </packages>
+  </test> -->  <!-- Test -->
+</suite> <!-- Suite -->
